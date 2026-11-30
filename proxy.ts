@@ -7,7 +7,7 @@ import type { NextRequest } from "next/server";
  * indexable; the canonical tags already point there, this just removes any
  * duplicate-content ambiguity.
  */
-export function middleware(request: NextRequest) {
+export function proxy(request: NextRequest) {
   const response = NextResponse.next();
   const host = request.headers.get("host") ?? "";
 
